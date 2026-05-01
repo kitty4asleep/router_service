@@ -1,0 +1,28 @@
+PROVIDERS = {
+    "zhenhaoji": ("ZHENHAOJI_BASE_URL", "ZHENHAOJI_API_KEY"),
+    "sunlea": ("SUNLEA_BASE_URL", "SUNLEA_API_KEY"),
+    "fuka": ("FUKA_BASE_URL", "FUKA_API_KEY"),
+    "kongbeiqie": ("KBQ_BASE_URL", "KBQ_API_KEY"),
+    "ciallo": ("CIALLO_BASE_URL", "CIALLO_API_KEY"),
+
+    "ling": ("LING_BASE_URL", "LING_API_KEY"),
+    "tree": ("TREE_BASE_URL", "TREE_API_KEY"),
+    "run": ("RUN_BASE_URL", "RUN_API_KEY"),
+    "zyra": ("ZYRA_BASE_URL", "ZYRA_API_KEY"),
+    "ciwei": ("CIWEI_BASE_URL", "CIWEI_API_KEY"),
+    "sakura": ("SAKURA_BASE_URL", "SAKURA_API_KEY"),
+    "pond": ("POND_BASE_URL", "POND_API_KEY"),
+    "soul": ("SOUL_BASE_URL", "SOUL_API_KEY"),
+    "cups": ("CUPS_BASE_URL", "CUPS_API_KEY"),
+    "yizi": ("YIZI_BASE_URL", "YIZI_API_KEY"),
+    "paolu": ("PAOLU_BASE_URL", "PAOLU_API_KEY"),
+    "heabl": ("HEABL_BASE_URL", "HEABL_API_KEY"),
+    "ice": ("ICE_BASE_URL", "ICE_API_KEY"),
+    "ekan": ("EKAN_BASE_URL", "EKAN_API_KEY"),
+    "wong": ("WONG_BASE_URL", "WONG_API_KEY"),
+
+    "miao": ("MIAO_BASE_URL", "MIAO_API_KEY"),
+    "qwqtao": ("QWQTAO_BASE_URL", "QWQTAO_API_KEY"),
+    "elysiver": ("ELYSIVER_BASE_URL", "ELYSIVER_API_KEY"),
+    "hotaru": ("HOTARU_BASE_URL", "HOTARU_API_KEY"),
+}
