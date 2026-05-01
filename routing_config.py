@@ -10,7 +10,7 @@ PROVIDERS = {
     "run": ("RUN_BASE_URL", "RUN_API_KEY"),
     "zyra": ("ZYRA_BASE_URL", "ZYRA_API_KEY"),
     "ciwei": ("CIWEI_BASE_URL", "CIWEI_API_KEY"),
-    "sakura": ("SAKURA_BASE_URL", "SAKURA_API_KEY"),
+    "gg": ("GG_BASE_URL", "GG_API_KEY"),
     "pond": ("POND_BASE_URL", "POND_API_KEY"),
     "soul": ("SOUL_BASE_URL", "SOUL_API_KEY"),
     "cups": ("CUPS_BASE_URL", "CUPS_API_KEY"),
